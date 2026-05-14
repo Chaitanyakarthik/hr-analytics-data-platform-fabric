@@ -1,4 +1,4 @@
-🚀 Fabric HR Attrition Data Engineering Pipeline
+🚀 Fabric HR Attrition Data Pipeline
 
 An end-to-end Data Engineering project built using Microsoft Fabric to design, orchestrate, and transform HR datasets into a scalable Lakehouse architecture, delivering workforce attrition insights through interactive analytics.
 
@@ -167,7 +167,4 @@ Automate pipeline triggers
 
 Add Row-Level Security in Power BI
 
-👨‍💻 Author
 
-Chaitanya Karthik Tavanati
-Data Engineering | Microsoft Fabric | Lakehouse Architecture
